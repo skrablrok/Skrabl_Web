@@ -427,12 +427,14 @@
   // Gmail) and shows the result under the button; without JS/fetch the form still posts normally
   const fmsg = $('fmsg'), say = (t, ok) => { fmsg.textContent = t; fmsg.className = ok === undefined ? '' : ok ? 'ok' : 'err'; };
   const THANKS = 'Hvala! Sporočilo je poslano, odgovorim vam v najkrajšem možnem času.';
+  const formOpened = Date.now(); // the Apps Script rejects posts without this timing, which bots that skip this page's JS never send
   if (form && window.fetch) form.addEventListener('submit', async e => {
     e.preventDefault();
     if (form.botcheck && form.botcheck.checked) return; // bot
     const btn = form.querySelector('button[type=submit]'), fd = new FormData(form), data = {};
     for (const [k, v] of fd) if (k !== 'storitve') data[k] = v;
     data.storitve = fd.getAll('storitve').join(', ') || '—'; // every ticked service, not only the last one
+    data.t = Date.now() - formOpened;
     data.paket = data.paket || '—';
     if (data.paket !== '—') data.sporocilo = 'IZBRANI PAKET: ' + data.paket + '\n\n' + (data.sporocilo || ''); // also in the message, so it shows in the e-mail whatever template the script uses
     btn.disabled = true; say('Pošiljam …');
