@@ -557,3 +557,27 @@ a.ig svg{width:18px;height:18px;display:block}
 .roll dd a.ig svg{width:30px;height:30px}
 @media (max-width:640px){.roll dd a.ig{justify-content:center}}
 .menu .contact a.ig+a.ig{margin-left:8px}
+
+/* ---------- december 2026: transparent pricing note, case-study facts, service "Kaj dobite" ---------- */
+.pnote--info{margin-top:12px;border-style:solid;border-color:var(--line)}
+.pnote--info b{background:transparent;border:1px solid var(--lamp-2);color:var(--lamp-2);font:600 14px/1 var(--f-mono)}
+
+/* reference case-study facts */
+.pmeta{margin:22px 0 0;padding:0;display:grid;gap:0;max-width:520px;border-top:1px solid var(--line)}
+.pmeta div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.pmeta dt{font:600 11px/1.6 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.pmeta dd{margin:0;font:300 15px/1.5 var(--f-body);color:rgba(241,237,230,.9)}
+.proj .pmeta + .btn, .proj .pmeta ~ .btn{margin-top:26px}
+.proj--lead{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.proj--lead h3{font-size:clamp(56px,6.4vw,104px)}
+@media (max-width:980px){.proj--lead{grid-template-columns:1fr}.pmeta div{grid-template-columns:96px minmax(0,1fr)}}
+
+/* service pages: three facts, editorial columns with hairlines */
+.sinfo .fwrap{max-width:1200px}
+.sinfo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:10px}
+.sinfo-col{padding:30px clamp(16px,2.4vw,34px) 10px;border-left:1px solid var(--line)}
+.sinfo-col:first-child{border-left:0;padding-left:0}
+.sinfo-no{display:block;font:400 clamp(44px,4.6vw,72px)/.8 var(--f-display);color:transparent;-webkit-text-stroke:1.2px var(--lamp);margin-bottom:22px}
+.sinfo-col h3{font:400 clamp(28px,2.6vw,40px)/.95 var(--f-display);text-transform:uppercase;letter-spacing:.01em;margin:0 0 14px}
+.sinfo-col p{font:300 16px/1.65 var(--f-body);color:rgba(241,237,230,.85);margin:0;max-width:38ch}
+@media (max-width:860px){.sinfo-grid{grid-template-columns:1fr}.sinfo-col{border-left:0;padding:26px 0;border-bottom:1px solid var(--line)}}
