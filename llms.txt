@@ -20,7 +20,7 @@ Ključna dejstva:
 - [Digitalni marketing](https://skrablweb.si/marketing.html): spletno oglaševanje
 
 ## Reference
-- [Izdelane spletne strani](https://skrablweb.si/reference.html): BTINOX, Manus Aurea, Slikopleskarstvo Novak, VIP STROJ, Matkom
+- [Izdelane spletne strani](https://skrablweb.si/reference.html): BT Inženiring, BTINOX, Manus Aurea, Slikopleskarstvo Novak, VIP STROJ, Matkom
 
 ## Več
 - [O meni](https://skrablweb.si/#o_nas)
