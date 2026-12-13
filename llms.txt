@@ -3,9 +3,10 @@
 > SKRABLWEB je blagovna znamka Roka Škrabla, spletnega razvijalca iz Ljubljane, ki izdeluje spletne strani po meri za podjetja v Ljubljani in po vsej Sloveniji. Vsaka stran je v celoti napisana v kodi po naročilu, hitra, varna in prilagojena vsem napravam – brez mesečnih naročnin.
 
 Ključna dejstva:
-- Storitve: izdelava spletnih strani, izdelava spletnih trgovin, SEO optimizacija, UI/UX dizajn, katalogi in fotografiranje izdelkov, digitalni marketing
+- Storitve: izdelava spletnih strani, izdelava spletnih trgovin, grafično oblikovanje in spletni dizajn, SEO optimizacija in hitrost strani, katalogi in fotografiranje izdelkov, oglaševanje na družbenih omrežjih, prenova obstoječih strani
 - Cena: izdelava spletne strani od 150 €, enkratno plačilo brez mesečne naročnine za izdelavo; domena in morebitno gostovanje se plačujeta ponudniku posebej
-- Postopek: spoznavni pogovor → načrtovanje in dizajn → izvedba in razvoj → testiranje in predaja
+- Postopek: pogovor in cena → predlog dizajna → koda in vsebina → objava
+- Delo: vse opravi Rok Škrabl sam, brez podizvajalcev; SKRABLWEB deluje od septembra 2025
 - Sodelovanje: preko študentskega servisa
 - Območje: Ljubljana in vsa Slovenija
 - Jezik: slovenščina
@@ -14,10 +15,10 @@ Ključna dejstva:
 ## Storitve
 - [Izdelava spletnih strani](https://skrablweb.si/stran.html): spletne strani po meri za podjetja, od 150 €
 - [Izdelava spletnih trgovin](https://skrablweb.si/trgovina.html): spletne trgovine z varnimi plačili
-- [SEO optimizacija](https://skrablweb.si/seo.html): boljša vidnost na Googlu
-- [UI/UX dizajn](https://skrablweb.si/dizajn.html): oblikovanje preglednih vmesnikov
+- [SEO optimizacija in hitrost](https://skrablweb.si/seo.html): tehnična ureditev za iskalnike in hitrejše nalaganje
+- [Dizajn in grafično oblikovanje](https://skrablweb.si/dizajn.html): logotip, celostna podoba, vizitke, grafike za družbena omrežja, dizajn strani
 - [Katalogi in fotografiranje](https://skrablweb.si/katalogi.html): produktna fotografija, katalogi in brošure za tisk
-- [Digitalni marketing](https://skrablweb.si/marketing.html): spletno oglaševanje
+- [Oglaševanje](https://skrablweb.si/marketing.html): oglasi na Instagramu, Facebooku in Googlu
 
 ## Reference
 - [Izdelane spletne strani](https://skrablweb.si/reference.html): BT Inženiring, BTINOX, Manus Aurea, Slikopleskarstvo Novak, VIP STROJ, Matkom

@@ -581,3 +581,14 @@ a.ig svg{width:18px;height:18px;display:block}
 .sinfo-col h3{font:400 clamp(28px,2.6vw,40px)/.95 var(--f-display);text-transform:uppercase;letter-spacing:.01em;margin:0 0 14px}
 .sinfo-col p{font:300 16px/1.65 var(--f-body);color:rgba(241,237,230,.85);margin:0;max-width:38ch}
 @media (max-width:860px){.sinfo-grid{grid-template-columns:1fr}.sinfo-col{border-left:0;padding:26px 0;border-bottom:1px solid var(--line)}}
+
+/* Mnenja strank (sekcija #mnenja je v index.html zakomentirana, dokler ni resničnih mnenj) */
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.quote{margin:0;padding:30px;border-radius:14px;border:1px solid var(--line)}
+.quote blockquote{margin:0 0 22px;font:300 clamp(18px,1.6vw,22px)/1.5 var(--f-body);color:var(--film)}
+.quote figcaption{display:grid;gap:4px}
+.quote figcaption b{font-weight:600}
+.quote figcaption span{font:600 11px/1.4 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+@media (max-width:820px){.quotes{grid-template-columns:1fr}}
+
+.roll dd a[href^="mailto:"]{text-transform:none;font-family:var(--f-body);font-weight:400;font-size:.62em;letter-spacing:0}

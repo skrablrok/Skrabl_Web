@@ -453,7 +453,8 @@
 
   /* ---------------- cookie notice ---------------- */
   // the site sets no cookies: this only informs, links the privacy policy and remembers (localStorage) that it was closed
-  (() => {
+  // Disabled: the site sets no cookies, so no notice is required; it only covered content on phones.
+  false && (() => {
     try { if (localStorage.getItem('sw-cookies') === '1') return; } catch (e) {}
     const n = document.createElement('div');
     n.className = 'cookie'; n.setAttribute('role', 'region'); n.setAttribute('aria-label', 'Obvestilo o piškotkih');
