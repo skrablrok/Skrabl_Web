@@ -10,7 +10,7 @@ Ključna dejstva:
 - Sodelovanje: preko študentskega servisa
 - Območje: Ljubljana in vsa Slovenija
 - Jezik: slovenščina
-- Kontakt: skrablrok1@gmail.com, +386 30 239 005, kontaktni obrazec na https://skrablweb.si/#kontakt-obr-vse
+- Kontakt: info@skrablweb.si, +386 30 239 005, kontaktni obrazec na https://skrablweb.si/#kontakt-obr-vse
 
 ## Storitve
 - [Izdelava spletnih strani](https://skrablweb.si/stran.html): spletne strani po meri za podjetja, od 150 €

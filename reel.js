@@ -480,7 +480,7 @@
       else throw new Error(j.message || r.status);
     } catch (err) {
       console.warn('form:', err);
-      say('Pošiljanje ni uspelo. Pišite mi na skrablrok1@gmail.com ali pokličite +386 30 239 005.', false);
+      say('Pošiljanje ni uspelo. Pišite mi na info@skrablweb.si ali pokličite +386 30 239 005.', false);
     } finally {
       btn.disabled = false;
       if (cap) { capTok = ''; capSet('idle', 'Nisem robot'); } // a solved challenge can be used only once
