@@ -438,7 +438,8 @@
   async function capSolve() {
     capSet('working', 'Preverjam …');
     const c = await (await fetch(form.action + '?izziv=1', { cache: 'no-store' })).json();
-    if (!c || !c.challenge || !c.salt) throw new Error('izziv');
+    // a script version without the check (no challenge offered): don't lock visitors out, send without it
+    if (!c || !c.challenge || !c.salt) { capSet('idle', 'Nisem robot'); return ''; }
     const enc = new TextEncoder(), max = +c.maxnumber || 100000, step = 500;
     for (let i = 0; i <= max; i += step) {
       const nums = Array.from({ length: Math.min(step, max - i + 1) }, (_, k) => i + k);
