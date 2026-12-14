@@ -616,3 +616,9 @@ a.ig svg{width:18px;height:18px;display:block}
 @keyframes capspin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.cap[data-state=working] .cap-ico{animation-duration:2s}}
 @media (max-width:420px){.cap-meta{margin-left:42px;width:100%}}
+
+/* "Kako delam": the pinned left column must fit short laptop screens (heading sized by height too, button on one line) */
+.pgrid .side{top:max(80px,10vh)}
+.pgrid .side .fh{font-size:clamp(56px,min(8.6vw,17.5vh),140px);margin-bottom:.2em}
+.pgrid .side .btn{white-space:nowrap}
+@media (max-height:560px){.pgrid .side{position:static}}
