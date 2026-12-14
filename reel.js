@@ -428,13 +428,47 @@
   const fmsg = $('fmsg'), say = (t, ok) => { fmsg.textContent = t; fmsg.className = ok === undefined ? '' : ok ? 'ok' : 'err'; };
   const THANKS = 'Hvala! Sporočilo je poslano, odgovorim vam v najkrajšem možnem času.';
   const formOpened = Date.now(); // the Apps Script rejects posts without this timing, which bots that skip this page's JS never send
+  /* "Nisem robot": the Apps Script issues a signed challenge (GET ?izziv=1), the browser finds the number whose
+     SHA-256 matches (~30k hashes, under a second) and sends it with the form; the script checks signature, answer,
+     expiry and single use. No cookies, no third-party service. Starts quietly when the visitor begins filling in. */
+  const cap = $('cap'), capBtn = $('capBtn'), capTxt = $('capTxt');
+  let capTok = '', capRun = null;
+  const capSet = (st, txt) => { if (!cap) return; cap.dataset.state = st; capTxt.textContent = txt; capBtn.setAttribute('aria-checked', st === 'done' ? 'true' : st === 'working' ? 'mixed' : 'false'); };
+  const toHex = buf => Array.from(new Uint8Array(buf), b => b.toString(16).padStart(2, '0')).join('');
+  async function capSolve() {
+    capSet('working', 'Preverjam …');
+    const c = await (await fetch(form.action + '?izziv=1', { cache: 'no-store' })).json();
+    if (!c || !c.challenge || !c.salt) throw new Error('izziv');
+    const enc = new TextEncoder(), max = +c.maxnumber || 100000, step = 500;
+    for (let i = 0; i <= max; i += step) {
+      const nums = Array.from({ length: Math.min(step, max - i + 1) }, (_, k) => i + k);
+      const hs = await Promise.all(nums.map(n => crypto.subtle.digest('SHA-256', enc.encode(c.salt + n))));
+      const hit = hs.findIndex(h => toHex(h) === c.challenge);
+      if (hit >= 0) {
+        capTok = btoa(JSON.stringify({ algorithm: c.algorithm, challenge: c.challenge, number: nums[hit], salt: c.salt, signature: c.signature }));
+        capSet('done', 'Preverjeno');
+        return capTok;
+      }
+    }
+    throw new Error('rešitev');
+  }
+  const capEnsure = () => capTok ? Promise.resolve(capTok) : (capRun = capRun || capSolve().catch(err => { capSet('error', 'Preverjanje ni uspelo – kliknite znova'); throw err; }).finally(() => { capRun = null; }));
+  if (cap && form && window.crypto && crypto.subtle) {
+    capBtn.addEventListener('click', () => { capEnsure().catch(() => {}); });
+    form.addEventListener('focusin', e => { if (!cap.contains(e.target)) capEnsure().catch(() => {}); }, { once: true });
+  }
+
   if (form && window.fetch) form.addEventListener('submit', async e => {
     e.preventDefault();
     if (form.botcheck && form.botcheck.checked) return; // bot
+    if (cap) {
+      try { await capEnsure(); } catch (err) { say('Preverjanje »Nisem robot« ni uspelo. Kliknite polje in poskusite znova.', false); return; }
+    }
     const btn = form.querySelector('button[type=submit]'), fd = new FormData(form), data = {};
     for (const [k, v] of fd) if (k !== 'storitve') data[k] = v;
     data.storitve = fd.getAll('storitve').join(', ') || '—'; // every ticked service, not only the last one
     data.t = Date.now() - formOpened;
+    if (capTok) data.captcha = capTok;
     data.paket = data.paket || '—';
     if (data.paket !== '—') data.sporocilo = 'IZBRANI PAKET: ' + data.paket + '\n\n' + (data.sporocilo || ''); // also in the message, so it shows in the e-mail whatever template the script uses
     btn.disabled = true; say('Pošiljam …');
@@ -447,7 +481,10 @@
     } catch (err) {
       console.warn('form:', err);
       say('Pošiljanje ni uspelo. Pišite mi na skrablrok1@gmail.com ali pokličite +386 30 239 005.', false);
-    } finally { btn.disabled = false; }
+    } finally {
+      btn.disabled = false;
+      if (cap) { capTok = ''; capSet('idle', 'Nisem robot'); } // a solved challenge can be used only once
+    }
   });
   if (fmsg && /[?&]poslano=1/.test(location.search)) say(THANKS, true);
 
