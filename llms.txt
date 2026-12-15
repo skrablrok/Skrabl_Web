@@ -3,7 +3,7 @@
 > SKRABLWEB je blagovna znamka Roka Škrabla, spletnega razvijalca iz Ljubljane, ki izdeluje spletne strani po meri za podjetja v Ljubljani in po vsej Sloveniji. Vsaka stran je v celoti napisana v kodi po naročilu, hitra, varna in prilagojena vsem napravam – brez mesečnih naročnin.
 
 Ključna dejstva:
-- Storitve: izdelava spletnih strani, izdelava spletnih trgovin, grafično oblikovanje in spletni dizajn, SEO optimizacija in hitrost strani, katalogi in fotografiranje izdelkov, oglaševanje na družbenih omrežjih, prenova obstoječih strani
+- Storitve: izdelava spletnih strani, izdelava spletnih trgovin, grafično oblikovanje in spletni dizajn, SEO optimizacija in hitrost strani, katalogi in fotografiranje izdelkov, oglaševanje na družbenih omrežjih, prenova obstoječih strani, IT podpora za podjetja (računalniki, Wi-Fi in omrežje, tiskalniki, e-pošta) kot zunanji IT sodelavec
 - Cena: izdelava spletne strani od 150 €, enkratno plačilo brez mesečne naročnine za izdelavo; domena in morebitno gostovanje se plačujeta ponudniku posebej
 - Postopek: pogovor in cena → predlog dizajna → koda in vsebina → objava
 - Delo: vse opravi Rok Škrabl sam, brez podizvajalcev; SKRABLWEB deluje od septembra 2025
@@ -19,6 +19,7 @@ Ključna dejstva:
 - [Dizajn in grafično oblikovanje](https://skrablweb.si/dizajn.html): logotip, celostna podoba, vizitke, grafike za družbena omrežja, dizajn strani
 - [Katalogi in fotografiranje](https://skrablweb.si/katalogi.html): produktna fotografija, katalogi in brošure za tisk
 - [Oglaševanje](https://skrablweb.si/marketing.html): oglasi na Instagramu, Facebooku in Googlu
+- [IT podpora](https://skrablweb.si/it-podpora.html): zunanji IT sodelavec za podjetja – računalniki, Wi-Fi in omrežje, tiskalniki, e-pošta, varnostne kopije
 
 ## Reference
 - [Izdelane spletne strani](https://skrablweb.si/reference.html): BT Inženiring, BTINOX, Manus Aurea, Slikopleskarstvo Novak, VIP STROJ, Matkom

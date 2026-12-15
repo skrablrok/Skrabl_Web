@@ -622,3 +622,6 @@ a.ig svg{width:18px;height:18px;display:block}
 .pgrid .side .fh{font-size:clamp(56px,min(8.6vw,17.5vh),140px);margin-bottom:.2em}
 .pgrid .side .btn{white-space:nowrap}
 @media (max-height:560px){.pgrid .side{position:static}}
+
+.scard.wide{grid-column:1/-1;min-height:0}
+.scard.wide p{max-width:62ch}
